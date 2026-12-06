@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Línia del temps - Julio Soliz</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@knight-lab/timelinejs@3.9.13/dist/css/timeline.css">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="timeline" style="width: 100%; height: 100vh;"></div>
+
+    <script type="module">
+        import { Timeline } from 'https://cdn.jsdelivr.net/npm/@knight-lab/timelinejs@3.9.13/+esm';
+
+        window.timeline = new Timeline(
+            'timeline',
+            'https://docs.google.com/spreadsheets/d/13MUDb3HCwMvyb2hsqIQEYtVZERktxwf6XPPF-_OJVcE/edit',
+            {
+                language: 'ca',
+                initial_zoom: 2,
+                script_path: 'https://cdn.jsdelivr.net/npm/@knight-lab/timelinejs@3.9.13/dist/js/'
+            }
+        );
+    </script>
+
+</body>
+</html>
